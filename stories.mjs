@@ -1,0 +1,102 @@
+export default [
+{
+ slug:'aggborough', save:'Midlands', club:'Kidderminster Harriers', type:'Feature',
+ title:'How Kidderminster outgrew Aggborough',
+ intro:'Four thousand seats, four Premier League seasons and a Champions League run. It took a second semi-final to get Harriers a home fit for Europe.',
+ body:`On the night Kidderminster played a home Champions League semi-final at Villa Park, the most extraordinary thing about the occasion was that they’d already been this far once before. The first time, they’d done it at Aggborough.
+
+Making Aggborough all-seater had left room for roughly 4,000 people. That was the capacity Harriers took into the Premier League. For four seasons, a visit from one of the biggest clubs in England could put no more people through the gates than a good afternoon in non-league football.
+
+The arithmetic got sillier with every round in Europe. Progress through the Champions League brought extra home fixtures, each worth a fortune to a club with a big enough ground. At Aggborough an entire European campaign could pass before the turnstiles recorded as many admissions as a rival might manage on a single Wednesday night.
+
+Then came a second successive semi-final. Moving the tie to Villa Park solved the immediate problem of finding seats. It also meant that, for one of the biggest home fixtures in their history, Harriers had to leave Kidderminster.
+
+The ground they finally secured would hold 50,000. To get a sense of the leap, imagine every single regular from the old all-seater Aggborough taking a seat in the new place. There’d still be room for another 46,000.
+
+Twelve years of management took Harriers into a title race that included Arsenal, Liverpool and both Manchester clubs. The best measure of how quickly it happened might be the old ground. For a while, practically everyone who’d watched Kidderminster take on Europe at home could have fitted into the away end on the return trip.`
+},
+{
+ slug:'fukushima',save:'Journeyman',club:'Fukushima United',type:'World football',
+ title:'The J3 outsiders who knocked Inter and Atlético out of the Club World Cup',
+ intro:'Eight years separated a first job in Japan’s third tier and a meeting with Manchester City on the world stage.',
+ body:`Inter went out. Atlético Madrid followed. By the time Manchester City got a look at Fukushima United, two of Europe’s biggest clubs had already discovered what the rest of Asia knew about the side from Japan.
+
+The manager who took Fukushima to that Club World Cup arrived in J3 without a coaching badge. Eight years in one job is a long apprenticeship. The remarkable part was how little of it United spent waiting for results.
+
+Every domestic league campaign the manager oversaw from start to finish ended with Fukushima first. Promotion usually buys a side a season of lowered expectations. Here it became a chance to win another division. At continental level, United went on to win the Asian Champions League three times.
+
+The awkward question hanging over a team that dominant is how much of its football travels. Beating Inter gave Fukushima an answer. Following it up against Atlético made it considerably harder to dismiss the first result as a bad day for the favourites.
+
+City finally ended the run. For Fukushima’s manager, the next approach came from Borussia Dortmund. A career that began with the search for somebody willing to take a chance on an unqualified coach had reached the point where one of Germany’s biggest clubs was doing the asking.`
+},
+{
+ slug:'oldham',save:'Journeyman',club:'Oldham Athletic',type:'Tactics',
+ title:'Twelve points adrift, Oldham went back to 4-4-2',
+ intro:'A year out of football ended at the foot of League One. The new manager had six months and a system the squad couldn’t play.',
+ body:`Of all the things Oldham inherited from a manager who had won just about everything at Dortmund, the most useful was a willingness to bin the formation.
+
+Athletic were bottom of League One, twelve points from safety. Their new boss had spent a year out of the game and arrived with a preferred 4-2-3-1. The usual idea was to bring the wide forwards inside, send the full-backs beyond them and leave a deep playmaker behind the ball to pick the next pass.
+
+It asks a lot of the players on the flanks. Lose possession with the full-back halfway up the pitch and the nearest midfielder has to judge whether to chase out wide or protect the centre. Get that decision wrong and a team struggling for points can find itself defending its own box very quickly.
+
+Oldham didn’t have the players for the template. In came a 4-4-2, help on loan and reinforcement at centre-half. Two banks of four gave the wide players an obvious starting position when possession changed hands. A second striker offered a closer target for the first ball out.
+
+Even then, it took until the final two games to secure survival. The manager left once the job was done. Somewhere between Dortmund and Liverpool sits a six-month spell in League One in which the proudest entry on the season review was the name of the division Oldham would play in next year.`
+},
+{
+ slug:'motaung',save:'Midlands',club:'Coventry City',type:'Player profile',
+ title:'Nhlanhla Motaung and the art of the second run',
+ intro:'Coventry’s left-back has the speed to get beyond his winger. His real advantage comes a few seconds later.',
+ body:`Watch the opposing right-back when Nhlanhla Motaung sets off. If he follows the Coventry man towards the corner flag, the winger can turn inside. If he holds his ground, a simple pass down the line gives Motaung a running start.
+
+That’s the familiar dilemma posed by an overlapping full-back. What makes the South African such an awkward opponent is how often he can ask the question again in the same move.
+
+Take a typical sequence. The first overlap draws a midfielder across, the pass goes backwards and the defence steps out. A full-back catching his breath is now offside or walking back into position. Motaung has the acceleration to get back on terms and go again just as the midfielder turns to look at the ball.
+
+His profile explains the appeal. Acceleration and stamina both rate 17 out of 20, work rate 18 and determination a perfect 20. Technique, also 17, is the reason Coventry can afford to give him the ball in a tight space after all that running.
+
+There’s a defensive dividend too. A winger who has spent the afternoon following Motaung towards his own corner flag has a very long way to travel when Coventry finally lose the ball.`
+},
+{
+ slug:'dortmund',save:'Journeyman',club:'Borussia Dortmund',type:'Analysis',
+ title:'What Xabi Alonso inherited at Dortmund',
+ intro:'Two more Bundesliga titles and a Champions League gave Dortmund’s former manager a very personal target.',
+ body:`Walking away from a winning side carries a particular risk. Somebody else gets the chance to show just how easy you’ve made the job look.
+
+Dortmund had gone to Japan for the coach who took Fukushima United past Inter and Atlético Madrid. Years of silverware followed in Germany. When the manager resigned, the club turned to Xabi Alonso.
+
+Alonso added two more Bundesliga titles and a Champions League. That European trophy matters in any assessment of the handover. A deep squad can carry a new coach through the occasional poor weekend over a league season. A bad hour in a European knockout tie can undo a year’s work.
+
+For the departing manager there was a year away and then the very different business of keeping Oldham Athletic in League One. All the while the standard for a return to the top was being set in a very familiar stadium.
+
+When Liverpool came into the picture, there was a little more to the attraction than the chance to win in England. There was Alonso’s record to chase.`
+},
+{
+ slug:'geiles',save:'Midlands',club:'Kidderminster Harriers',type:'Scouting report',
+ title:'Why Chris Geiles wants the ball on the turn',
+ intro:'Four identical ratings explain the particular problem Harriers’ centre-forward poses for a high defensive line.',
+ body:`First touch, dribbling, pace and finishing. Chris Geiles scores 16 out of 20 in each. For a centre-half deciding how close to get to the Kidderminster striker, there’s an uncomfortable symmetry to that list.
+
+Stand off and Geiles can take his first touch across his body. Now he’s facing goal and the defender has to backpedal against a forward who is just as comfortable carrying the ball as he is chasing it. Step in tight and the same touch can put the ball into the space behind.
+
+The temptation with a quick striker is to keep aiming long passes over the top. That gives the goalkeeper a chance to come out and the covering defender a clear view of the race. A firm pass into Geiles’ feet, slightly to one side of his marker, can be much nastier.
+
+There’s a useful contrast in his passing, rated 11. Ask him to drop into midfield and thread the decisive ball through a crowd and Harriers are giving up an advantage. Put a team-mate close enough for a simple return pass and Geiles can spend the next two touches doing what he does best.
+
+The ideal ball into the striker might travel ten yards. It’s the direction he’s facing when it arrives that counts.`
+},
+{
+ slug:'liverpool',save:'Journeyman',club:'Liverpool',type:'Premier League',
+ title:'From League One survival to a title at Anfield',
+ intro:'Liverpool won the Premier League at the first attempt under a manager whose previous club had barely stayed in the third tier.',
+ body:`The last time the new Liverpool manager had been watching the English league tables this closely, the important number was the gap to safety at the bottom of League One.
+
+Oldham had been twelve points short when the call came. Keeping them up took almost every available fixture. At Anfield, the first season ended with Liverpool looking down the table at everybody else.
+
+It’s tempting to draw a straight line from Dortmund to Liverpool and treat the six months at Boundary Park as a curious diversion. Look at the whole career, though, and Oldham provided an answer to a question the other jobs left open.
+
+At Fukushima there had been eight years to build. At Dortmund the trophies kept coming even after the manager walked away. Oldham allowed half a season, a few additions and precious little scope to wait for the players to master an unfamiliar shape.
+
+Liverpool offered another test of how quickly a manager could get results from an inherited squad. A Premier League title in year one settled that part of the argument. Matching what Xabi Alonso achieved with the team left behind in Germany would take a little longer.`
+}
+]
