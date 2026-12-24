@@ -1,5 +1,55 @@
 export default [
 {
+ slug:'brennan',save:'Journeyman',club:'Liverpool',type:'Player profile',
+ title:'Adam Brennan took the long way to the Kop',
+ intro:'From the EFL to Minnesota and Mexico, then back to an England that had barely noticed him leave. How a Northern Irish No 10 helped take Liverpool from 14th to their first league title in decades.',
+ body:`It took Adam Brennan seven Premier League games for Liverpool to set up more goals than he managed in 71 league appearances for West Bromwich Albion.
+
+Four assists at The Hawthorns. Five by the time he’d got his feet under the table at Anfield. Somewhere between the two, English football had lost sight of a very good player.
+
+To be fair, you’d have needed to keep some odd hours to follow his progress.
+
+## The making of a goalscorer in Minnesota
+
+Brennan’s first 13 league appearances came at Rotherham United. He scored once. At Albion there were nine goals, enough to suggest an eye for the odd opening from midfield. Then came the decision that makes his career record such a good read. He went to Minnesota United.
+
+In almost exactly the same number of games as he’d played for Albion, Brennan scored 17 and laid on another nine. A midfielder who’d been directly involved in 13 goals in his time at West Brom had doubled that return in Major League Soccer.
+
+The obvious next step, at least from this side of the Atlantic, was a move back to England. Brennan went to Mexico instead. Another 67 league games followed at Monterrey, along with 12 goals and seven assists.
+
+By the time Liverpool came shopping, he’d played 136 league matches in North America. More than enough, you’d think, for somebody in England to have worked out what he was good at.
+
+## Anfield takes a chance
+
+Liverpool had finished 14th. They had debt to service, a wage bill running away from them and no European football to offer prospective signings. It had been nearly 15 years since they’d put together a serious title challenge.
+
+There was some comfort in the new manager’s contacts book. He knew the players he’d worked with at Borussia Dortmund and which of them could handle the football he wanted to play. For the job in the middle of his front four, though, he went to Monterrey and spent around £18m on Brennan.
+
+Seven league games in, Liverpool were third. They’d scored 16 goals. Brennan had scored two himself and supplied the final pass for five more.
+
+Even that start looked fairly modest alongside Newcastle United’s. They won their first ten.
+
+## What the Kop saw in him
+
+There’s a lovely bit of mischief in the way Brennan plays a one-two. Most players give the ball to a team-mate, run past their marker and expect it back. With Brennan, you suspect the first pass is an invitation to the defender to turn his head. A glance is plenty.
+
+Consider the choices facing a holding midfielder when Terry Reeves-Stewart has the ball deep for Liverpool. Sully Dobbins is up against the centre-halves. Nikita Zaitsev and Felipe Paredes want to come inside. Brennan is somewhere over the midfielder’s shoulder, quite happy to show for a short pass.
+
+Go with Brennan and he can bounce the ball straight back to Reeves-Stewart, spin away and be running at the back four by the time the return arrives. Stay put and he has room to turn. Now Dobbins can go, and Brennan has the nerve to try the pass between two defenders even when the easy ball out wide is there for him.
+
+That’s the part of his game you’d buy a ticket to watch. The part that got him eight league goals is what he does after taking the easy option. Once the ball goes wide, Brennan gets on his bike. With Dobbins occupying the centre-halves, the player arriving on the cutback is often the very man who started the move.
+
+## The other 28 games
+
+There’s a revealing split in Brennan’s numbers. Five assists in his first seven league games, then four in the remaining 28. Had the early excitement been entirely about the through balls, it might have worn off by Christmas.
+
+Instead he scored another six himself. Across 35 Premier League appearances he finished with eight goals, nine assists and an average rating of 7.36. Liverpool, who’d been looking up at Newcastle’s perfect start, ended the season looking down at the lot of them.
+
+The summer after winning their first league title in decades, Liverpool found £70m to bring Šime Zorić to Anfield. It’s easy to see the appeal of pairing a centre-forward who lives on the shoulder of the last defender with a No 10 who’ll try to find him through the eye of a needle.
+
+A word, though, for the Liverpool side that won it without him. When they needed somebody to see a pass nobody else could, they found a lad who’d played for Rotherham and West Brom. They just had to go to Mexico to get him.`
+},
+{
  slug:'zoric',save:'Journeyman',club:'Liverpool',type:'Transfers',
  title:'Why Šime Zorić pushed for a £70m move to Liverpool',
  intro:'He scored 161 goals for Borussia Dortmund and still lost his place. At 29, the Croatian is backing the manager who once made him indispensable to do it again at Anfield.',
