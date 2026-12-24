@@ -91,3 +91,7 @@ h2{font-size:25px}
 .copy,.intro{font-size:19px}
 h1{font-size:36px}
 }
+.copy h2{font:700 1.3em Arial,sans-serif;margin-top:1.6em}
+.copy h2:before{flex-shrink:0}
+.copy .note{font:italic 16px Arial,sans-serif;color:#52616a}
+.copy blockquote{border-left:4px solid #93da22;padding:12px 18px;margin:18px 0;background:#eff3ec;line-height:1.5}

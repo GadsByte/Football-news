@@ -34,6 +34,11 @@ for(const s of stories){
  page(s.slug,s.title,`<article class="story"><a class="back" href="/${s.save.toLowerCase()}/">← ${s.save}</a>
  <div>${label(s)} · ${s.type}</div><h1>${s.title}</h1><p class="intro">${s.intro}</p>
  <div class="bar">${meta(s)}<button data-save="${s.slug}">${bookmark}<span>Save story</span></button></div>
- ${image(s)}<div class="copy">${s.body.split('\n\n').map(t=>'<p>'+t+'</p>').join('')}</div></article>
+ ${image(s)}<div class="copy">${s.body.split('\n\n').map(t=>{
+  if(t.startsWith('## '))return '<h2>'+t.slice(3)+'</h2>'
+  if(t.startsWith('> '))return '<blockquote>'+t.slice(2)+'</blockquote>'
+  if(t.startsWith('*'))return '<p class="note">'+t.slice(1,-1)+'</p>'
+  return '<p>'+t+'</p>'
+ }).join('')}</div></article>
  <h2>More from ${s.save}</h2>${grid(stories.filter(t=>s.save===t.save&&s!==t).slice(0,3))}`,s.save,s.intro)
 }

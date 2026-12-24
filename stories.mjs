@@ -1,5 +1,57 @@
 export default [
 {
+ slug:'zoric',save:'Journeyman',club:'Liverpool',type:'Transfers',
+ title:'Why Šime Zorić pushed for a £70m move to Liverpool',
+ intro:'He scored 161 goals for Borussia Dortmund and still lost his place. At 29, the Croatian is backing the manager who once made him indispensable to do it again at Anfield.',
+ body:`Mikel Kramer could probably have told Šime Zorić how this would end. There was a time at Borussia Dortmund when Kramer, approaching his mid-twenties and keen to play, had a fairly compelling case for a move. His problem was that Dortmund played with one centre-forward. His bigger problem was that the centre-forward was Šime Zorić.
+
+Now it’s Zorić who has pushed for the exit. Liverpool have paid £70m to reunite the Croatia international with his former manager, bringing an end to a Dortmund career worth 161 goals and 41 assists in 260 appearances.
+
+For once, the two sets of supporters can make a decent case that their club got the better deal.
+
+## The cost of waiting another year
+
+By 25, Zorić had already scored 83 times in 118 games for Dortmund. Alongside Kelly and Van Riel, he was one of the constants of a side that kept finding ways to win in Europe. Ask Tottenham supporters about the night he put three past them.
+
+Dortmund kept winning after the manager left. Xabi Alonso added another two Bundesliga titles and a Champions League. Somewhere along the way, the first name on the team sheet became a decision for the coach to make. By the time Liverpool came calling, Zorić had lost his place.
+
+Put yourself in his boots. At 29, how many summers have you got left in which the champions of England will spend £70m on you? Give it a year and you might win your place back. You might also turn 30 with a season’s worth of substitute appearances to explain to your next employer.
+
+Then there’s the identity of the man doing the asking. Liverpool’s manager had spent years picking Zorić ahead of perfectly good alternatives. Of all the assurances a striker can get about how much he’ll play, that history takes some beating.
+
+## How Liverpool found £70m
+
+Three members of Liverpool’s title-winning side wanted out. Between them they were earning more than £1m a week. Their departures brought in roughly £120m, and well over half of it has gone straight back out on one player.
+
+It’s a striking decision for a club that had to contend with debt, a spiralling wage bill and a spell outside Europe. Liverpool have spent heavily on a player whose resale value could fall sharply over the course of his contract. The return they’re banking on is another title challenge while he’s still quick enough to run away from Premier League centre-halves.
+
+## The run before the finish
+
+The obvious place to start with Zorić is the finish. He’s scored 62 times in 97 appearances for Croatia. Give him a clear sight of goal and he likes to open his body and place the ball beyond the keeper. The interesting bit for Liverpool’s wide forwards happens a couple of seconds earlier.
+
+Picture the left winger cutting in, with the opposition right-back trailing him. Zorić starts on the shoulder of the nearer centre-half. If he comes short for the ball, he risks bringing another defender straight into his winger’s path. Instead, watch for him to drift across the defender’s blind side and then dart into the gap between the two centre-halves.
+
+Follow him and the winger has room to shoot. Pass him on and Liverpool have a split second to slip the ball through. That little hesitation over who takes him is where Zorić earns his money.
+
+He can make the chance himself, too. There’s a touch of Fernando Torres about the way he squares up a defender at speed, knocks the ball several yards beyond him and backs himself to get there first. He’s especially dangerous doing it straight through the middle, where a covering defender has to be very sure of his tackle.
+
+The less convincing route is the high ball up to halfway. Zorić directs a header beautifully when he arrives on the move. Asking him to spend an afternoon wrestling a bigger centre-half for punts out of defence would be a curious use of £70m.
+
+## From the stands
+
+*Imagined supporter reactions from the Football Manager save*
+
+> “I was perfectly happy with the fee until I saw him holding the shirt. Then I remembered Spurs.” — Lena, Dortmund
+
+> “We spent years telling good strikers to be patient because Šime was playing every week. Can hardly have a go at him for wanting to leave when it’s his turn.” — Jonas, Dortmund
+
+> “Three lads out, a million a week off the books and we’ve still managed to spend seventy million quid on a 29-year-old. I’d quite like to know who’s getting him the ball.” — Dan, Liverpool
+
+> “You know that ball across the six-yard box where everyone in the Kop gets up and it rolls out for a throw? Reckon we’ve just bought the bloke who gets on the end of it.” — Leanne, Liverpool
+
+There’s one detail of the reunion worth remembering. The manager who knows exactly how good Zorić can be also knows what it costs a striker to sit behind him. Liverpool’s other forwards might want a word with Mikel Kramer.`
+},
+{
  slug:'aggborough', save:'Midlands', club:'Kidderminster Harriers', type:'Feature',
  title:'How Kidderminster outgrew Aggborough',
  intro:'Four thousand seats, four Premier League seasons and a Champions League run. It took a second semi-final to get Harriers a home fit for Europe.',
